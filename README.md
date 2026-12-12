@@ -1,8 +1,8 @@
 # Explainable Passive Acoustic Obstacle Classification
 
-This project explores whether sound recorded near a fan can distinguish an empty setup from different obstacle conditions. It compares a k-nearest neighbors (KNN) classifier and decision trees, including a tree that uses original acoustic features to provide readable classification rules.
+This project explores whether sound recorded near a fan can distinguish an empty setup from different obstacle conditions. It uses decision trees, including a tree trained on original acoustic features to provide readable classification rules.
 
-![Illustration of the experimental setup: fan, airflow, obstacle, and microphone](obstacle_setup.png)
+
 
 ## Experiment and data
 
@@ -26,17 +26,14 @@ Each segment is represented by 166 features: the mean and standard deviation of 
 
 Each source recording is divided chronologically into approximately 70% training, 10% validation, and 20% test blocks. Windows that cross a boundary are excluded to avoid sharing audio samples between splits. This produces 1,935 training, 271 validation, and 549 test segments; 14 boundary segments are excluded.
 
-For the PCA models, feature selection, standardization, and PCA are fitted using training data only. The first 50 components explain **90.06%** of the standardized training variance. KNN neighbor count and tree depth are selected using the validation set.
+For the PCA model, feature selection, standardization, and PCA are fitted using training data only. The first 50 components explain **90.06%** of the standardized training variance. Tree depth is selected using the validation set.
 
-![Cumulative PCA explained variance on the training data](report_pca.png)
+
 
 | Model | Input | Validation accuracy | Test accuracy |
 | --- | --- | ---: | ---: |
-| 1-nearest neighbor | 50 principal components | 100.00% | 99.45% |
 | Decision tree, maximum depth 4 | 50 principal components | 98.89% | 97.63% |
 | Decision tree, maximum depth 3 | Original features | 100.00% | 98.91% |
-
-![KNN confusion matrix on the test data](report_knn_confusion.png)
 
 ## Decision-tree explanation
 
@@ -48,7 +45,7 @@ The original-feature tree learned these sequential rules:
 
 The later thresholds apply only to segments that reach those branches. Log-mel means describe energy in particular frequency bands; the MFCC summarizes part of the spectral shape. These thresholds describe the fitted model and depend on the recording and feature-extraction settings.
 
-![Decision tree fitted on original acoustic features](report_decision_tree.png)
+
 
 ## Reproduce the analysis
 

@@ -2,7 +2,7 @@
 
 This project explores whether sound recorded near a fan can distinguish an empty setup from different obstacle conditions. It uses decision trees, including a tree trained on original acoustic features to provide readable classification rules.
 
-![Illustration of the experimental setup: fan, airflow, obstacle, and microphone](obstacle_setup.png)
+<img width="1752" height="529" alt="image" src="https://github.com/user-attachments/assets/0540ba92-d279-4e47-95a6-91e373c3f088" />
 
 ## Experiment and data
 
@@ -28,7 +28,7 @@ Each source recording is divided chronologically into approximately 70% training
 
 For the PCA model, feature selection, standardization, and PCA are fitted using training data only. The first 50 components explain **90.06%** of the standardized training variance. Tree depth is selected using the validation set.
 
-![Cumulative PCA explained variance on the training data](report_pca.png)
+<img width="2390" height="1190" alt="image" src="https://github.com/user-attachments/assets/e54a6ff7-1cf4-425f-b09b-87bcfd2c2860" />
 
 | Model | Input | Validation accuracy | Test accuracy |
 | --- | --- | ---: | ---: |
@@ -45,7 +45,7 @@ The original-feature tree learned these sequential rules:
 
 The later thresholds apply only to segments that reach those branches. Log-mel means describe energy in particular frequency bands; the MFCC summarizes part of the spectral shape. These thresholds describe the fitted model and depend on the recording and feature-extraction settings.
 
-![Decision tree fitted on original acoustic features](report_decision_tree.png)
+<img width="2390" height="1190" alt="image" src="https://github.com/user-attachments/assets/ae1b2fe8-136f-45df-a292-4a000295d1a1" />
 
 ## Reproduce the analysis
 

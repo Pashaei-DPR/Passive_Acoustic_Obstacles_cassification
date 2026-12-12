@@ -1,0 +1,4 @@
+node,samples_at_node,feature,threshold,left_rule,left_samples,left_class_distribution,right_rule,right_samples,right_class_distribution
+0,1935,logmel_44_mean,-9.303686141967773,<= threshold,1363,"Bottle far: 31.0%, Bottle near: 31.5%, Empty: 0.0%, cube: 37.6%",> threshold,572,"Bottle far: 0.0%, Bottle near: 0.0%, Empty: 100.0%, cube: 0.0%"
+1,1363,mfcc_07_mean,8.17327356338501,<= threshold,512,"Bottle far: 0.0%, Bottle near: 0.0%, Empty: 0.0%, cube: 100.0%",> threshold,851,"Bottle far: 49.6%, Bottle near: 50.4%, Empty: 0.0%, cube: 0.0%"
+3,851,logmel_35_mean,-7.206183195114136,<= threshold,429,"Bottle far: 0.0%, Bottle near: 100.0%, Empty: 0.0%, cube: 0.0%",> threshold,422,"Bottle far: 100.0%, Bottle near: 0.0%, Empty: 0.0%, cube: 0.0%"

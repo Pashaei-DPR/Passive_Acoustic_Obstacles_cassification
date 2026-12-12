@@ -28,7 +28,7 @@ Each source recording is divided chronologically into approximately 70% training
 
 For the PCA model, feature selection, standardization, and PCA are fitted using training data only. The first 50 components explain **90.06%** of the standardized training variance. Tree depth is selected using the validation set.
 
-<img width="2390" height="1190" alt="image" src="https://github.com/user-attachments/assets/e54a6ff7-1cf4-425f-b09b-87bcfd2c2860" />
+<img width="889" height="590" alt="image" src="https://github.com/user-attachments/assets/5359ac19-c487-438b-ac37-6ea24ac7b48d" />
 
 | Model | Input | Validation accuracy | Test accuracy |
 | --- | --- | ---: | ---: |
